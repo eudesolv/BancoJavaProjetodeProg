@@ -5,13 +5,13 @@ public class Main {
 
     static Scanner sc = new Scanner(System.in);
     static Banco banco = new Banco("Banco Java");
-    static Gerente gerente = new Gerente("Amaury Silva", "244466666", "001");
+    static Gerente gerente = new Gerente("Amaury Silva", "235975", "001");
     static CalculadoraImposto calculadora = new CalculadoraImposto();
 
     public static void main(String[] args) {
         int opcao;
 
-        System.out.println("     Bem-vindo ao " + banco.getNome());
+        System.out.println(" Bem-vindo ao " + banco.getNome());
 
 
         do {
@@ -20,7 +20,7 @@ public class Main {
 
             switch (opcao) {
                 case 0: 
-                System.out.println("Encerrando o sistema......."); break;
+                System.out.println("Encerrando o sistema..."); break;
                 case 1: 
                 criarConta(); break;
                 case 2: 
